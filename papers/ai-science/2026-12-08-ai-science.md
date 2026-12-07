@@ -1,0 +1,3 @@
+# AI & Economics of Science Papers — 2026-12-08
+
+No new qualifying papers were found in the 30-day window. The arXiv harvest (cat:econ.GN, cs.DL, cs.CY; 18 keyword-matching hits) returned only items already covered in prior digests or out of scope (e.g., a digital-heritage knowledge-portal paper unrelated to the economics of science), and a supplemental search of NBER, SSRN, CEPR, IZA, and Research Policy surfaced only candidates already in prior digests (NBER w34953, w34964, w34312, w35143, w35859) or published outside the window (NBER w35859, issued October 2026; a Research Policy article whose exact date could not be confirmed after a 403 on ScienceDirect).
