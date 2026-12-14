@@ -1,5 +1,7 @@
 # AI & Economics of Science Papers — 2026-11-26
 
+> **Archive correction, 14 December 2026.** All five entries in this issue appeared earlier. Entries 1, 2, 3 and 5 repeat [25 November](2026-11-25-ai-science.md). Entry 4 repeats [24 November](2026-11-24-ai-science.md). This issue adds no new papers. The original summaries remain below for reference.
+
 ## 1. Survivors in science: A comprehensive analysis of gender disparities [Econ of Science]
 
 **Authors:** Marek Kwiek, Lukasz Szymula
